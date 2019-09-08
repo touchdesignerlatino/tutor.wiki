@@ -1,0 +1,1 @@
+Este archivo .TOE cuenta con ejemplos de uso de los OPERADORES a niveles generales dentro de la interfas de TouchDesigner.
